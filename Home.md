@@ -1,9 +1,3 @@
 Welcome to the vb.NET_FTP wiki!
 
-ToDo:
-
-make uri and paths more robust
-
-add FTP_DeleteFile in FTP Class
-
-add FTP_UploadFile in FTP Class
+purpose of this simple wrapper is to make basic ftp function easier in vb.net...
